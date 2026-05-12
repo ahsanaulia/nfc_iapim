@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "674155086686",
+    "project_id": "iapim-nfc",
+    "storage_bucket": "iapim-nfc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:674155086686:android:d5d40a30f2bbd941c6c5cf",
+        "android_client_info": {
+          "package_name": "com.example.iapim_nfc"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAFCTC1rXMSS1VxVjwHW7z1qsLPQ5xFo90"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
